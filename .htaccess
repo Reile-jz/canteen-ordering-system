@@ -1,0 +1,7 @@
+# Documentation, SQL dumps, backups and logs are not web content.
+# PHP files are executed, so they are unaffected.
+<FilesMatch "\.(md|sql|bak|log|ini|env)$">
+  Require all denied
+</FilesMatch>
+
+Options -Indexes

@@ -1,0 +1,20 @@
+﻿# Database passwords & API keys
+.env
+db_config.local.php
+config.php
+db.php
+
+# User-uploaded files
+assets/uploads/
+/uploads/
+
+# Logs, backups & temporary files
+*.log
+*.tmp
+*.bak
+
+# OS & Code Editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

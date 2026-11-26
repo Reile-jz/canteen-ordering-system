@@ -1,0 +1,37 @@
+/* Cart page (buyer/cart.php) */
+.cart-layout {
+  display: grid; gap: 24px; align-items: start;
+  grid-template-columns: minmax(0, 1fr) 320px;
+}
+@media (max-width: 860px) {
+  .cart-layout { grid-template-columns: 1fr; }
+}
+
+.cart-table td { vertical-align: top; }
+.qty-form { display: flex; align-items: center; gap: 6px; }
+.qty-form input {
+  width: 70px; padding: 6px; text-align: center;
+  border: 1px solid var(--line-strong); border-radius: 8px;
+}
+.remove-form { margin: 6px 0 0; }
+
+.link-button {
+  background: none; border: 0; padding: 0;
+  color: var(--wine); text-decoration: underline;
+  cursor: pointer; font-size: .9rem;
+}
+.link-button.danger { color: var(--danger); }
+
+.cart-summary { position: sticky; top: 80px; }
+.summary-rows { margin: 0 0 12px; }
+.summary-rows div {
+  display: flex; justify-content: space-between;
+  padding: 6px 0; border-bottom: 1px dashed var(--line);
+}
+.summary-rows dt, .summary-rows dd { margin: 0; }
+.summary-rows dd { font-weight: 600; }
+.btn-block { display: block; width: 100%; text-align: center; }
+.btn.is-disabled { opacity: .5; pointer-events: none; }
+.clear-form { margin-top: 10px; }
+.small { font-size: .85rem; }
+.empty-cart { text-align: center; padding: 40px 20px; }

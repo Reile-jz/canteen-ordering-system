@@ -1,0 +1,45 @@
+/* Welcome page only */
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr);
+  gap: 32px;
+  align-items: center;
+  padding-top: 56px;
+  padding-bottom: 24px;
+}
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: .14em;
+  font-size: .78rem;
+  font-weight: 700;
+  color: var(--sky-ink);
+  margin-bottom: 8px;
+}
+.lead { font-size: 1.15rem; color: var(--muted); max-width: 44ch; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+.btn-ghost-outline { background: transparent; color: var(--wine); border-color: var(--wine); }
+.btn-ghost-outline:hover { background: var(--wine-soft); }
+.hero-media video, .hero-placeholder {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 16px;
+  border: 1px solid var(--line);
+  background: var(--sky-soft);
+}
+.hero-placeholder {
+  display: grid;
+  place-items: center;
+  font-family: var(--serif);
+  font-size: 1.4rem;
+  color: var(--sky-ink);
+}
+.shop-card h3 { margin: 0 0 4px; }
+.shop-card .badge { margin-bottom: 12px; }
+.guide { padding-left: 22px; }
+.guide li { margin-bottom: 10px; }
+
+@media (max-width: 719px) {
+  .hero { grid-template-columns: 1fr; padding-top: 32px; }
+  .hero-media { order: -1; }
+}

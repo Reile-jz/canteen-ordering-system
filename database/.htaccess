@@ -1,0 +1,5 @@
+# This folder is for imports, backups and CLI tools — never web content.
+# Deny everything so schema dumps, password hashes and setup scripts cannot be
+# downloaded from a browser.
+Require all denied
+Options -Indexes
